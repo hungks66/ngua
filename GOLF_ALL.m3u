@@ -1,5 +1,216 @@
 #EXTM3U
+#EXTINF:0 tvg-id="ch306" tvg-name="UK: Sky Sports Golf HD" tvg-logo="http://hls.gd/images/chIcons/306.png" tvg-rec="7", UK: Sky Sports Golf HD
+http://13.hls.gd/ch306/mono.m3u8?token=andreas80.v2_B7miVlgtRT5QY3NPR2hNJfoi_zn6VA4uGE91Rqib2wfGUfG3NSx-mWKExsn2w01SWTvYhaAO5HsHxA
+#EXTINF:0,Sky Sports Golf HD [UK]
+http://nl01.plink-pile.ch/24239/index.m3u8?token=mFYDC4cScXy9ZS
+#EXTINF:-1 tvg-id="sky-sports-golf" tvg-logo="https://oktv.uz/Channels/ch_695.png" group-title="NEW GOLF" catchup="shift" catchup-days="5",Sky Sports Golf UK
+https://de.oktv.uz:3005/ch_sky_sports_golf_uk/index.m3u8?token=DmarH4uxDB9S
+#EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-logo="https://oktv.uz/Channels/ch_3847.png" group-title="NEW GOLF" catchup="shift" catchup-days="5",Sky Sports Golf HD [UK]
+https://de.oktv.uz:3005/ch_skysportsgolfhduk/index.m3u8?token=DmarH4uxDB9S
 
+#EXTINF:-1 tvg-id="ch_golf_channel_cz" tvg-logo="https://oktv.uz/Channels/ch_3330.png" group-title="NEW GOLF" catchup="shift" catchup-days="5",Golf Channel CZ
+https://de.oktv.uz:3005/ch_golf_channel_cz/index.m3u8?token=DmarH4uxDB9S
+#EXTINF:0 tvg-rec="0",Golf Channel HD CA
+http://fc1qlunj.tvclub.xyz/iptv/275EP3V8V4MZHG8KQGLFDPSK/6481/index.m3u8
+#EXTINF:0 tvg-rec="0",Golf Channel HD CA
+http://hv8bnhcf.virelloso.top/iptv/YSSM7RW8HGUETY/6481/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sport Golf HD DE
+http://hv8bnhcf.virelloso.top/iptv/YSSM7RW8HGUETY/5043/index.m3u8
+
+#EXTINF:0 tvg-rec="3",Sky Sport Golf HD DE
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/5043/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sport Golf HD DE
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/5043/index.m3u8
+
+#EXTINF:0 tvg-rec="0",Golf Channel HD CA
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/6481/index.m3u8
+#EXTINF:0 tvg-rec="0",Sport Klub Golf HR
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/7277/index.m3u8
+#EXTINF:0 tvg-rec="0",Golf Channel HD CA
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/6481/index.m3u8
+
+#EXTINF:0 tvg-id="ch3402" tvg-name="US: GolfPass HD" tvg-logo="http://hls.gd/images/chIcons/3402.png" tvg-rec="7", US: GolfPass HD
+http://13.hls.gd/ch3402/mono.m3u8?token=andreas80.v2_TeOhNrry-fPbCFsnrJebLG9effyJSHcdWuUlSkQ7poHJfK0F0KtwITjn0Sw5eAy9iNpabHZGA0_zH3g
+
+#EXTINF:0 tvg-id="ch2197" tvg-name="US: Golf Channel HD" tvg-logo="http://hls.gd/images/chIcons/2197.png" tvg-rec="7", US: Golf Channel HD
+http://13.hls.gd/ch2197/mono.m3u8?token=andreas80.v2_Y3Z1uvhr8sE7E6Epj8_jy6DcPrHqGF6n2omW9R9uoscUwwLS5IN8K9hzORa_gBvAwe3dGoSnfQDwczQ
+
+#EXTINF:0 tvg-id="ch3968" tvg-name="CZ: Golf Channel" tvg-logo="http://hls.gd/images/chIcons/3968.png" tvg-rec="7", CZ: Golf Channel
+http://13.hls.gd/ch3968/mono.m3u8?token=andreas80.v2_acXSAJZ-_0qhuaf8oLewCusjeLVLyuMYX9asjQA8PnFk3SZpxj33_oOdbwR208mkbDbw5mQPXp7WUnQ
+
+#EXTINF:0 tvg-id="ch2447" tvg-name="UK: Sky Sports Golf HD 50fps" tvg-logo="http://hls.gd/images/chIcons/2447.png" tvg-rec="7", UK: Sky Sports Golf HD 50fps
+http://13.hls.gd/ch2447/mono.m3u8?token=andreas80.v2_wo1zMhU04ujF8d4etvuDoOhHlT-Ua5FcvjzRXm7vVUw4AiuMIBd4dijKShzJRBBCIpjr9AevohQ4YoQ
+#EXTINF:0,Golf Channel
+http://nl01.plink-pile.ch/19139/index.m3u8?token=mFYDC4cScXy9ZS
+#EXTINF:0 tvg-id="ch3033" tvg-name="Sky Sport Golf Sat HD" tvg-logo="http://hls.gd/images/chIcons/3033.png" tvg-rec="7", Sky Sport Golf Sat HD
+http://13.hls.gd/ch3033/mono.m3u8?token=andreas80.v2_nOFuRnDU0H6F-a5QY81mW2K_EDRuZYaKRBybfMq2kMa1i6Z5VX7tKZXh96YE0hpGh0TS4U4XEl5MMhc
+#EXTINF:0 tvg-id="ch1875" tvg-name="Sky Sport Golf HD DE" tvg-logo="http://hls.gd/images/chIcons/1875.png" tvg-rec="7", Sky Sport Golf HD DE
+http://13.hls.gd/ch1875/mono.m3u8?token=andreas80.v2_mZg7J1c6tLhy2lMdsCOwVAg8_LNLQ-hdjhJ4S9hA0ZJFQ5WWZBkofdQMfA5hEIcXM9gYbO7Q0NcqDeU
+
+#EXTINF:0 tvg-rec="0",Golf Channel HD US
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/30089/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sports Golf HD 50 UK
+http://t49rvy2n.ottclub.xyz/iptv/VAU8656NGQ3EH65RVBWZ85PF/9293/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sport Golf HD DE
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/5043/index.m3u8
+#EXTINF:0 tvg-rec="0",Golf Channel HD US
+http://hv8bnhcf.virelloso.top/iptv/YSSM7RW8HGUETY/30089/index.m3u8
+#EXTINF:0,CANAL+ Golf Austria
+http://nl01.plink-pile.ch/15857/index.m3u8?token=mFYDC4cScXy9ZS
+#EXTINF:0 tvg-rec="0",Golf Channel HD US
+http://fc1qlunj.tvclub.xyz/iptv/275EP3V8V4MZHG8KQGLFDPSK/30089/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sports Golf HD 50 UK
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/9293/index.m3u8
+
+#EXTINF:0,Sky Sport Golf [DE]
+http://nl01.plink-pile.ch/18006/index.m3u8?token=mFYDC4cScXy9ZS
+#EXTINF:0 tvg-rec="3",Sky Sports Golf HD 50 UK
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/9293/index.m3u8
+#EXTINF:0 tvg-rec="0",Golf Channel HD US
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/30089/index.m3u8
+#EXTINF:0 tvg-rec="3",Sky Sports Golf HD 50 UK
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/9293/index.m3u8
+#EXTINF:0 tvg-id="ch2421" tvg-name="IT: Sky Sport Golf HD" tvg-logo="http://hls.gd/images/chIcons/2421.png" tvg-rec="7", IT: Sky Sport Golf HD
+http://13.hls.gd/ch2421/mono.m3u8?token=andreas80.v2_APZB6nYeUYZY5XgR2x2F0GiS7l5m0YWpehNpXYPdoSwoi3_ybvVgAnCD_lIFuA45Y62O78PM33ClPDI
+
+#EXTINF:0 tvg-rec="3",Sky Sports Golf HD 50 UK
+http://fc1qlunj.tvclub.xyz/iptv/275EP3V8V4MZHG8KQGLFDPSK/9293/index.m3u8
+#EXTINF:-1 tvg-rec="0" catchup-days="0" group-title="Спортивные" tvg-id="26781" tvg-logo="http://epg.propg.net/img/channel_icons/26781.png" ,Golf Channel
+http://rr2.tvdosug.net/~201939f9541a128749c33289ec084fea1b6/26781/hls/pl.m3u8
+#EXTINF:0  tvg-id="elb2712"  catchup="flussonic" catchup-days="3" tvg-name="Sky Sport Golf DE" group-title="Спортивные" tvg-logo="https://p.rapidnas.org/img/logos/sport/sky-sport-golf-de.png",Sky Sport Golf DE
+http://cdn.balelbrus.com/bigteisti3/aa_2_5024/index.m3u8?token=SlpleGUwOTN8fFVsTm9aM2w1WTNZeU9BPT0=
+#EXTINF:-1 tvg-rec="0" group-title="USA",Golf Channel HD CA
+http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/6481/index.m3u8
+#EXTINF:-1 tvg-rec="0" group-title="USA",Golf Channel HD US
+http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/30089/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="[img]http://epg.one/img2/3624.png[/img]" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2PCDLY8XPGWTT4/6481/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="http://epg.one/img2/3624.png" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/6481/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="http://epg.one/img2/3624.png" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E6RPBPN5RLBP5Z/6481/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="http://epg.one/img2/3624.png" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/6481/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="http://epg.one/img2/3624.png" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/6481/index.m3u8
+#EXTINF:0 group-title="Канада | Canada" tvg-id="3624" tvg-logo="http://epg.one/img2/3624.png" tvg-rec="0",Golf Channel HD CA
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/H9APP9BNY3LCP8/6481/index.m3u8
+
+#EXTINF:-1 tvg-id="golf-tv" tvg-logo="https://oktv.uz/Channels/ch_717.png" group-title="Спорт | Sport" catchup="shift" catchup-days="5",Golf TV HD
+https://de.oktv.uz:3005/ch_golf_tv_hd/index.m3u8?token=DmarH4uxDB9S
+#EXTINF:0 group-title="США | USA" tvg-id="8418" tvg-logo="http://epg.one/img2/8418.png" tvg-rec="0",Golf Channel HD US
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E6RPBPN5RLBP5Z/30089/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="4907" tvg-logo="http://epg.one/img2/4907.png" tvg-rec="0",V Sport Golf HD DK
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/32024/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="9114" tvg-logo="http://epg.one/img2/9114.png" tvg-rec="3",Sky Sport Golf HD DE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/5043/index.m3u8
+
+#EXTINF:0 group-title="новые каналы" tvg-id="4907" tvg-logo="http://epg.one/img2/4907.png" tvg-rec="0",V Sport Golf HD DK
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/32024/index.m3u8
+
+#EXTINF:0 group-title="новые каналы" tvg-id="9114" tvg-logo="http://epg.one/img2/9114.png" tvg-rec="3",Sky Sport Golf HD DE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/5043/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="4578" tvg-logo="http://epg.one/img2/4578.png" tvg-rec="3",Sky Sports Golf HD 50 UK
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/9293/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="9114" tvg-logo="http://epg.one/img2/9114.png" tvg-rec="3",Sky Sport Golf HD DE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/5043/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="8418" tvg-logo="http://epg.one/img2/8418.png" tvg-rec="0",Golf Channel HD US
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/30089/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="4578" tvg-logo="http://epg.one/img2/4578.png" tvg-rec="3",Sky Sports Golf HD 50 UK
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/9293/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="8418" tvg-logo="http://epg.one/img2/8418.png" tvg-rec="0",Golf Channel HD US
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/30089/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="4578" tvg-logo="http://epg.one/img2/4578.png" tvg-rec="3",Sky Sports Golf HD 50 UK
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/9293/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="8418" tvg-logo="http://epg.one/img2/8418.png" tvg-rec="0",Golf Channel HD US
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/30089/index.m3u8
+
+#=======================================M+ Golf===================================================================================================================
+#EXTINF:0 tvg-rec="3",M+ Golf ES
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/6075/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Golf ES
+http://banqlefo.streamoras.top/iptv/PR5ML8LT75UHRF/6075/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="0",M+ Golf HD ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/31844/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="0",M+ Golf HD ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/31844/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Golf HD ES
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/31844/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Golf ES
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/6075/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Golf HD ES
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/31844/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="3",M+ Golf ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/6075/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="3",M+ Golf ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/6075/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="[img]http://epg.one/img2/3104.png[/img]" tvg-rec="3",M+ Golf ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2PCDLY8XPGWTT4/6075/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="0",M+ Golf HD ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E6RPBPN5RLBP5Z/31844/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="3",M+ Golf ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/6075/index.m3u8
+#EXTINF:0 group-title="Испания | Spain" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="3",M+ Golf ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/E6RPBPN5RLBP5Z/6075/index.m3u8
+#EXTINF:0 tvg-rec="3",M+ Golf ES
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/6075/index.m3u8
+#EXTINF:0 group-title="новые каналы" tvg-id="3104" tvg-logo="http://epg.one/img2/3104.png" tvg-rec="0",M+ Golf HD ES
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/31844/index.m3u8
+#EXTINF:0 tvg-rec="0",M+ Golf HD ES
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/31844/index.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-id="now-golf-3-hk" tvg-logo="https://oktv.uz/Channels/ch_3812.png" group-title="Великобритания | United Kingdom" catchup="shift" catchup-days="5",Now Golf 3 HD [UK]
+https://de.oktv.uz:3005/ch_nowgolf3hduk/index.m3u8?token=DmarH4uxDB9S
+#EXTINF:-1 tvg-id="now-golf-2-hk" tvg-logo="https://oktv.uz/Channels/ch_3813.png" group-title="Великобритания | United Kingdom" catchup="shift" catchup-days="5",Now Golf 2 HD [UK]
+https://de.oktv.uz:3005/ch_nowgolf2hduk/index.m3u8?token=DmarH4uxDB9S
+#EXTINF:-1 catchup-days="3" catchup-type="flussonic" tvg-id="elb2712" group-title="Спорт" tvg-logo="https://bittv.ltd/images/icon/200x200/sport/sky-sport-golf-de.png",Sky Sport Golf DE
+http://cdn.bittv.ltd/bigteisti3/aa_2_5024/index.m3u8?token=N3BxdDlwZTN1NDpzeGUxZTF4bTBz
+#EXTINF:0 group-title="Германия | Germany" tvg-id="9114" tvg-logo="http://epg.one/img/9114.png" tvg-rec="3",Sky Sport Golf HD DE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ALANMGX4DZB89D/5043/index.m3u8
+#EXTINF:0 group-title="Хорватия | Croatia" tvg-id="4544" tvg-logo="http://epg.one/img2/4544.png" tvg-rec="0",Sport Klub Golf HR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/7277/index.m3u8
+#EXTINF:0 group-title="Хорватия | Croatia" tvg-id="4544" tvg-logo="http://epg.one/img2/4544.png" tvg-rec="0",Sport Klub Golf HR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/7277/index.m3u8
+#EXTINF:0 group-title="Хорватия | Croatia" tvg-id="4544" tvg-logo="http://epg.one/img2/4544.png" tvg-rec="0",Sport Klub Golf HR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/9XRQY39QKZPFFG/7277/index.m3u8
+#EXTINF:0 group-title="Хорватия | Croatia" tvg-id="4544" tvg-logo="[img]http://epg.one/img2/4544.png[/img]" tvg-rec="0",Sport Klub Golf HR
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/2PCDLY8XPGWTT4/7277/index.m3u8
+#EXTINF:0 tvg-rec="0",Sport Klub Golf HR
+http://hv8bnhcf.virelloso.top/iptv/YSSM7RW8HGUETY/7277/index.m3u8
+#EXTINF:0 tvg-rec="0",Sport Klub Golf HR
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/7277/index.m3u8
+#EXTINF:0 tvg-rec="0",Sport Klub Golf HR
+http://t49rvy2n.ottclub.xyz/iptv/VAU8656NGQ3EH65RVBWZ85PF/7277/index.m3u8
+#EXTINF:0 tvg-rec="0",Sport Klub Golf HR
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/7277/index.m3u8
+
+
+#EXTINF:0 tvg-rec="0",V Sport Golf SE
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/12077/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf SE
+http://fc1qlunj.tvclub.xyz/iptv/275EP3V8V4MZHG8KQGLFDPSK/12077/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf SE
+http://nshc6pbs.velstraso.top/iptv/72CHXHCQTR25T7AGB62EZBRE/12077/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf HD DK
+http://bafsxzzv.vexiumis.top/iptv/LPL68LPQ7VTT3W/32024/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf SE
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/12077/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf HD DK
+http://hv8bnhcf.virelloso.top/iptv/YSSM7RW8HGUETY/32024/index.m3u8
+#EXTINF:0 tvg-rec="0",V Sport Golf HD DK
+http://6fa41fdf.akadatel.com/iptv/STU9BG4REB35BC/32024/index.m3u8
+#EXTINF:0 tvg-id="ch1111" tvg-name="SE: V Sport Golf HD" tvg-logo="http://hls.gd/images/chIcons/1111.png" tvg-rec="0", SE: V Sport Golf HD
+http://13.hls.gd/ch1111/mono.m3u8?token=andreas80.v2_DC0Z3jEN-2VvHuyTADwFWhd4wpjN9IvTEoBCL9B3jO2zLJYv1kQrI9VEh4kMvjCxoYYMUoolAaNcqWA
+#EXTINF:0 group-title="NEW GOLF" tvg-id="4907" tvg-logo="http://epg.one/img2/4907.png" tvg-rec="0",V Sport Golf SE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/6QECVVUC7SQUSC/12077/index.m3u8
+#EXTINF:0 group-title="NEW GOLF" tvg-id="4907" tvg-logo="http://epg.one/img2/4907.png" tvg-rec="0",V Sport Golf SE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/H9APP9BNY3LCP8/12077/index.m3u8
+#EXTINF:0 group-title="NEW GOLF" tvg-id="4907" tvg-logo="http://epg.one/img2/4907.png" tvg-rec="0",V Sport Golf SE
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PRD4WPRUDE2EUQ/12077/index.m3u8
 #EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-name="GB: SKY SPORTS GOLF (FHD)" tvg-logo="http://www.tmsimg.com/assets/s24216_ll_h3_aa.png" group-title="UK SPORTS",GB: SKY SPORTS GOLF (FHD)
 http://smar8-tv.xyz:8880/at80@sb13.org/uuRucKWT3d/91206
 #EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-name="GB: SKY SPORTS GOLF (HD)" tvg-logo="http://www.tmsimg.com/assets/s67695_ll_h3_aa.png" group-title="UK SPORTS",GB: SKY SPORTS GOLF (HD)
